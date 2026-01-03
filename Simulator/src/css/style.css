@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+:root {
+  --card-w: clamp(80px, 8vw, 120px);
+  --card-h: calc(var(--card-w) * 1.4);
+}
+
+.card {
+  width: 6rem;
+  height: 9rem;
+  background: black;
+  cursor: pointer;
+}
+
+#zones {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1rem;
+}
+
+.zone {
+  position: relative;
+  width: 6rem;
+  height: 9rem;
+  border: 2px solid red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#hand {
+  position: fixed;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.75rem;
+}
+
+.hand-card {
+  width: var(--card-w);
+  height: var(--card-h);
+  background: black;
+  cursor: pointer;
+}
+
+#ui {
+  position: fixed;
+  bottom: 5%;
+  right: 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#graveyard {
+  position: fixed;
+  top: 10%;
+  left: 5%;
+  width: var(--card-w);
+  height: var(--card-h);
+  background: black;
+}
+
+#gyCount {
+  position: fixed;
+  top: calc(10% + var(--card-h) + 0.5rem);
+  left: 5%;
+}
+
+/* atributes given to cards etc */
+
+.hidden {
+  display: none;
+}
+
+.selected {
+  outline: 3px solid lime;
+}
