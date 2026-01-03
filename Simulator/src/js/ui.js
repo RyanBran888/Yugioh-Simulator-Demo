@@ -4,6 +4,7 @@ export const deckCount = document.getElementById("deckCount");
 export const gyCount = document.getElementById("gyCount");
 export const discardBtn = document.getElementById("discardBtn");
 export const graveyard = document.getElementById("graveyard");
+
 //updates the counters and updates the visibility of the GY
 export function updateUI() {
   deckCount.textContent = `Deck: ${state.deck}`;
@@ -20,5 +21,8 @@ export function updateUI() {
     discardBtn.classList.add("hidden");
   }
 
-  
+  if(state.deck <= 0) {
+    deck.classList.add("hidden");
+    drawBtn.classList.add("hidden");
+  }
 }
